@@ -1,6 +1,6 @@
 cask "afterword" do
-  version "6.0.4"
-  sha256 "8c0a38f48a3cfa41a724a4cee3a040fea7011b7203a38deda09540364e62d5f2"
+  version "6.0.5"
+  sha256 "21774b0fa5da2e998e7aa24941451e3a0949564723a46a95fcf18b1e6dedfaff"
 
   url "https://getafterword.me/download/Afterword-#{version}.dmg"
   name "Afterword"
